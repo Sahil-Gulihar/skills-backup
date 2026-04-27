@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "lastComputedDate": "2026-04-01",
+  "dailyActivity": [
+    {
+      "date": "2026-01-17",
+      "messageCount": 99,
+      "sessionCount": 1,
+      "toolCallCount": 22
+    },
+    {
+      "date": "2026-01-18",
+      "messageCount": 512,
+      "sessionCount": 3,
+      "toolCallCount": 87
+    },
+    {
+      "date": "2026-01-21",
+      "messageCount": 318,
+      "sessionCount": 4,
+      "toolCallCount": 96
+    },
+    {
+      "date": "2026-01-23",
+      "messageCount": 145,
+      "sessionCount": 2,
+      "toolCallCount": 36
+    },
+    {
+      "date": "2026-01-28",
+      "messageCount": 587,
+      "sessionCount": 1,
+      "toolCallCount": 44
+    },
+    {
+      "date": "2026-01-29",
+      "messageCount": 135,
+      "sessionCount": 1,
+      "toolCallCount": 10
+    },
+    {
+      "date": "2026-02-03",
+      "messageCount": 93,
+      "sessionCount": 4,
+      "toolCallCount": 16
+    },
+    {
+      "date": "2026-02-04",
+      "messageCount": 1555,
+      "sessionCount": 2,
+      "toolCallCount": 61
+    },
+    {
+      "date": "2026-02-06",
+      "messageCount": 507,
+      "sessionCount": 3,
+      "toolCallCount": 110
+    },
+    {
+      "date": "2026-02-09",
+      "messageCount": 456,
+      "sessionCount": 1,
+      "toolCallCount": 115
+    },
+    {
+      "date": "2026-02-12",
+      "messageCount": 978,
+      "sessionCount": 2,
+      "toolCallCount": 88
+    },
+    {
+      "date": "2026-03-07",
+      "messageCount": 608,
+      "sessionCount": 2,
+      "toolCallCount": 237
+    },
+    {
+      "date": "2026-03-11",
+      "messageCount": 159,
+      "sessionCount": 3,
+      "toolCallCount": 47
+    },
+    {
+      "date": "2026-03-13",
+      "messageCount": 188,
+      "sessionCount": 1,
+      "toolCallCount": 62
+    },
+    {
+      "date": "2026-03-14",
+      "messageCount": 131,
+      "sessionCount": 1,
+      "toolCallCount": 42
+    },
+    {
+      "date": "2026-03-29",
+      "messageCount": 65,
+      "sessionCount": 2,
+      "toolCallCount": 21
+    }
+  ],
+  "dailyModelTokens": [
+    {
+      "date": "2026-01-17",
+      "tokensByModel": {
+        "claude-sonnet-4-5-20250929": 9887
+      }
+    },
+    {
+      "date": "2026-01-18",
+      "tokensByModel": {
+        "claude-sonnet-4-5-20250929": 430,
+        "claude-opus-4-5-20251101": 2328
+      }
+    },
+    {
+      "date": "2026-01-21",
+      "tokensByModel": {
+        "claude-sonnet-4-5-20250929": 2755
+      }
+    },
+    {
+      "date": "2026-01-23",
+      "tokensByModel": {
+        "claude-sonnet-4-5-20250929": 1144
+      }
+    },
+    {
+      "date": "2026-01-28",
+      "tokensByModel": {
+        "claude-sonnet-4-5-20250929": 1693
+      }
+    },
+    {
+      "date": "2026-01-29",
+      "tokensByModel": {
+        "claude-sonnet-4-5-20250929": 3365
+      }
+    },
+    {
+      "date": "2026-02-03",
+      "tokensByModel": {
+        "claude-sonnet-4-5-20250929": 447
+      }
+    },
+    {
+      "date": "2026-02-04",
+      "tokensByModel": {
+        "claude-opus-4-5-20251101": 12965
+      }
+    },
+    {
+      "date": "2026-02-06",
+      "tokensByModel": {
+        "claude-sonnet-4-5-20250929": 40501
+      }
+    },
+    {
+      "date": "2026-02-09",
+      "tokensByModel": {
+        "claude-sonnet-4-5-20250929": 26808
+      }
+    },
+    {
+      "date": "2026-02-12",
+      "tokensByModel": {
+        "claude-sonnet-4-5-20250929": 33267
+      }
+    },
+    {
+      "date": "2026-03-07",
+      "tokensByModel": {
+        "claude-opus-4-6": 65679,
+        "claude-sonnet-4-6": 9379
+      }
+    },
+    {
+      "date": "2026-03-11",
+      "tokensByModel": {
+        "claude-sonnet-4-6": 53289
+      }
+    },
+    {
+      "date": "2026-03-13",
+      "tokensByModel": {
+        "claude-sonnet-4-6": 106739
+      }
+    },
+    {
+      "date": "2026-03-14",
+      "tokensByModel": {
+        "claude-sonnet-4-6": 36128
+      }
+    },
+    {
+      "date": "2026-03-29",
+      "tokensByModel": {
+        "claude-sonnet-4-6": 35770
+      }
+    }
+  ],
+  "modelUsage": {
+    "claude-sonnet-4-5-20250929": {
+      "inputTokens": 15532,
+      "outputTokens": 104765,
+      "cacheReadInputTokens": 45238542,
+      "cacheCreationInputTokens": 3855483,
+      "webSearchRequests": 0,
+      "costUSD": 0,
+      "contextWindow": 0,
+      "maxOutputTokens": 0
+    },
+    "claude-opus-4-5-20251101": {
+      "inputTokens": 5723,
+      "outputTokens": 9570,
+      "cacheReadInputTokens": 25700141,
+      "cacheCreationInputTokens": 1923960,
+      "webSearchRequests": 0,
+      "costUSD": 0,
+      "contextWindow": 0,
+      "maxOutputTokens": 0
+    },
+    "claude-sonnet-4-6": {
+      "inputTokens": 19316,
+      "outputTokens": 221989,
+      "cacheReadInputTokens": 22043010,
+      "cacheCreationInputTokens": 1523309,
+      "webSearchRequests": 0,
+      "costUSD": 0,
+      "contextWindow": 0,
+      "maxOutputTokens": 0
+    },
+    "claude-opus-4-6": {
+      "inputTokens": 15203,
+      "outputTokens": 50476,
+      "cacheReadInputTokens": 31422565,
+      "cacheCreationInputTokens": 645847,
+      "webSearchRequests": 0,
+      "costUSD": 0,
+      "contextWindow": 0,
+      "maxOutputTokens": 0
+    }
+  },
+  "totalSessions": 33,
+  "totalMessages": 6536,
+  "longestSession": {
+    "sessionId": "2400d436-3590-40cf-b3e9-591badbb8d4c",
+    "duration": 80483402,
+    "messageCount": 1271,
+    "timestamp": "2026-02-04T17:54:21.294Z"
+  },
+  "firstSessionDate": "2026-01-17T19:37:21.066Z",
+  "hourCounts": {
+    "0": 4,
+    "1": 1,
+    "2": 3,
+    "10": 1,
+    "13": 2,
+    "14": 1,
+    "15": 2,
+    "16": 3,
+    "18": 1,
+    "19": 3,
+    "20": 2,
+    "21": 1,
+    "22": 3,
+    "23": 6
+  },
+  "totalSpeculationTimeSavedMs": 0
+}

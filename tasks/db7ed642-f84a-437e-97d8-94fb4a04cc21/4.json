@@ -1,0 +1,9 @@
+{
+  "id": "4",
+  "subject": "Create context providers for global state",
+  "description": "Implement context/AppContext.tsx (request state, environment variables) and context/ThemeContext.tsx (dark/light mode) for global state management",
+  "activeForm": "Creating context providers",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

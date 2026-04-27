@@ -1,0 +1,9 @@
+{
+  "id": "3",
+  "subject": "Implement core library functions",
+  "description": "Create lib/api.ts (API request executor), lib/curl-parser.ts (cURL parsing), lib/snippet-generator.ts (code generation), and lib/environment.ts (variable substitution)",
+  "activeForm": "Implementing core library functions",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

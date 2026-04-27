@@ -1,0 +1,9 @@
+{
+  "id": "8",
+  "subject": "Update settings index to support tab param",
+  "description": "Update /dashboard/settings/page.tsx to check ?tab=billing and redirect appropriately",
+  "activeForm": "Updating settings index for billing",
+  "status": "pending",
+  "blocks": [],
+  "blockedBy": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "11",
+  "subject": "Add keyboard shortcuts and final polish",
+  "description": "Implement keyboard shortcuts (Ctrl+Enter to send), response download functionality, and final UI/UX improvements including loading states and error handling",
+  "activeForm": "Adding keyboard shortcuts and polish",
+  "status": "in_progress",
+  "blocks": [],
+  "blockedBy": []
+}

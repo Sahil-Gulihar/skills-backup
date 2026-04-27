@@ -1,0 +1,9 @@
+{
+  "id": "7",
+  "subject": "Create billing settings page",
+  "description": "Create /dashboard/settings/billing/page.tsx with subscription status and manage portal link",
+  "activeForm": "Creating billing settings page",
+  "status": "in_progress",
+  "blocks": [],
+  "blockedBy": []
+}

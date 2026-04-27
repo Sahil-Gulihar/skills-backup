@@ -1,0 +1,9 @@
+{
+  "id": "2",
+  "subject": "Create TypeScript interfaces and types",
+  "description": "Define TypeScript interfaces for Request, Response, Environment, Authentication, Headers, QueryParams, and other core types in types/index.ts",
+  "activeForm": "Creating TypeScript interfaces",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

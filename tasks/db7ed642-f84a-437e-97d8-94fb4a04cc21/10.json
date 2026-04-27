@@ -1,0 +1,9 @@
+{
+  "id": "10",
+  "subject": "Implement main page and layout",
+  "description": "Create app/page.tsx (main API testing interface) and app/layout.tsx (root layout with providers) to compose all components into a functional application",
+  "activeForm": "Implementing main page and layout",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

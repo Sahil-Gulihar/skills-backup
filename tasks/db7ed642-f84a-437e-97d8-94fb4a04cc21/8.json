@@ -1,0 +1,9 @@
+{
+  "id": "8",
+  "subject": "Implement CodeSnippets and ImportCurl components",
+  "description": "Create components/CodeSnippets/ (SnippetModal.tsx, SnippetGenerator.tsx) and components/ImportCurl/ (CurlImporter.tsx) for code generation and cURL import functionality",
+  "activeForm": "Implementing CodeSnippets and ImportCurl",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

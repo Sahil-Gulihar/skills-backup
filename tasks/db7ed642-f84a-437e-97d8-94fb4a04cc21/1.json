@@ -1,0 +1,9 @@
+{
+  "id": "1",
+  "subject": "Initialize Next.js project with TypeScript and dependencies",
+  "description": "Initialize Next.js 14+ project with TypeScript, install dependencies (Tailwind CSS, lucide-react, react-syntax-highlighter), and configure Tailwind with custom theme",
+  "activeForm": "Initializing Next.js project",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

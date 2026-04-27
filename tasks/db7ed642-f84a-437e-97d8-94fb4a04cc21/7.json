@@ -1,0 +1,9 @@
+{
+  "id": "7",
+  "subject": "Create ResponseViewer components",
+  "description": "Build components/ResponseViewer/ folder with StatusBar.tsx, ResponseBody.tsx, ResponseHeaders.tsx, and ResponseTabs.tsx with syntax highlighting support",
+  "activeForm": "Creating ResponseViewer components",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

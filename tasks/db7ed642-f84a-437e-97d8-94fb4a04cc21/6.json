@@ -1,0 +1,9 @@
+{
+  "id": "6",
+  "subject": "Create RequestBuilder components",
+  "description": "Build components/RequestBuilder/ folder with MethodSelector.tsx, UrlInput.tsx, QueryParams.tsx, Headers.tsx, BodyEditor.tsx, and AuthConfig.tsx",
+  "activeForm": "Creating RequestBuilder components",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

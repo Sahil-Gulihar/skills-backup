@@ -1,0 +1,9 @@
+{
+  "id": "9",
+  "subject": "Create Environment variable editor",
+  "description": "Build components/Environment/VariableEditor.tsx for in-memory environment variable management with {{variable}} syntax support",
+  "activeForm": "Creating Environment variable editor",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}

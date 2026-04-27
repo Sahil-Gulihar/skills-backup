@@ -1,0 +1,9 @@
+{
+  "id": "5",
+  "subject": "Build reusable UI components",
+  "description": "Create components/UI/ folder with reusable components: Button.tsx, Input.tsx, Select.tsx, Tabs.tsx, and Modal.tsx",
+  "activeForm": "Building reusable UI components",
+  "status": "completed",
+  "blocks": [],
+  "blockedBy": []
+}
